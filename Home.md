@@ -1,7 +1,9 @@
 ## Intro
 Hello, %username%!! How about simple screenshot-based testing tool with web interface? 
 You need fast regression testing tool for you static html files or web pages? You need is pedant!!!
+
 What is pedant?
+
 Pedant - it's cross - platform tool for checking web pages in different browsers.
 
 ## Browser support 

@@ -16,7 +16,7 @@ Pedant can work with:
 
 ## How it works
 
-I don't know :D
+It's work fast
 
 ## Read me moar
 * [How install pedant](install_guide)

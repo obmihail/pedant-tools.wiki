@@ -19,7 +19,11 @@ Don't forget make it executable:
 
 Now let's add alias for phantomjs in your ~/.bashrc
 
-> echo "alias phantomjs='~/pedant-tool/phantomjs-**1.9.7-linux-x86_64**/bin/phantomjs --webdriver=4445'" >> ~/.bashrc && source ~/.bashrc
+> echo "alias phantomjs='~/pedant-tool/phantomjs-**1.9.7-linux-x86_64**/bin/phantomjs --webdriver=4445'" >> ~/.bashrc 
+
+reload rashrc
+
+> source ~/.bashrc
 
 try run phantomjs
 
@@ -28,10 +32,14 @@ try run phantomjs
 you should see message:
 
 > PhantomJS is launching GhostDriver...
+
 > [INFO  - blabla] GhostDriver - Main - running on port 4445
 
 ## create another aliases for short commands:
+pedant
 > echo "alias pedant='python ~/pedant-tool/bin/pedant'" >> ~/.bashrc
+
+pedant-server
 > echo "alias pedant-server='python ~/pedant-tool/bin/pedant-server.py'" >> ~/.bashrc
 
 ## reload bashrc

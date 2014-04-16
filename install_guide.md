@@ -15,7 +15,7 @@
 Download last version phantomjs for your system from http://phantomjs.org/download.html and extract archieve in ~/pedant-tool/browsers folder. At moment last version is 1.9.7
 
 Don't forget make it executable:
-> chown +x ~/pedant-tool/phantomjs-*/bin/phantomjs
+> chmod +x ~/pedant-tool/phantomjs-*/bin/phantomjs
 
 Now let's add alias for phantomjs in your ~/.bashrc
 

@@ -130,10 +130,10 @@ you shold see output:
 
 # Test launch: [ANY OS]
 
-1. type in your command-line\terminal:
+type in your command-line\terminal:
 
 > pedant-server
 
-2. open in your browser: http://localhost:8081/
+open in your browser: http://localhost:8081/
 
 you should see pedant web interface

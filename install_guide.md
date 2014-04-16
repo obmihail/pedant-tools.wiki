@@ -64,17 +64,76 @@ you should see message:
 
 > Pedant not found items for checking in current folder
 
-Wonderfull! Now you can use pedant! Look [[how-use-it]] for more info
+## Wonderfull! Now you can use pedant! Look [[how-use-it]] for more info
 
 # [ Windows ]
 
-1. Install git: [manual](http://msysgit.github.com/), don't forget create rsa key and add to your github profile
-2. install python 2.7 and pip http://docs.python-guide.org/en/latest/starting/install/win/ (pedant need only python and pip)
-After install, set path:
+Install git: [manual](http://msysgit.github.com/), don't forget create rsa key and add to your github profile
+
+Install python 2.7 and pip http://docs.python-guide.org/en/latest/starting/install/win/ (pedant need only python and pip)
+After install, set path for python and pip:
+
 > setx path "%path%;C:\Python27\;C:\Python27\Scripts\"
 
-3. open command line
-4. Use git gui and clone this rep in **c:\pedant-tool\** folder
-5. Install selenium package:
+Use git gui and clone this rep in **c:\pedant-tool\** folder
+
+Install selenium package:
+
 > pip install --install-option="--install-purelib=C:\pedant-tool\lib\python" -U selenium
-6. try run 
+
+Install PIL library for python 2.7 from http://www.pythonware.com/products/pil/
+
+Download phantomjs from http://phantomjs.org/download.html in  c:\pedant-tool\browsers folder (you need create it)
+
+
+Let's create aliases for fast launch:
+
+> doskey pedant=python c:\pedant-tool\bin\pedant
+
+> doskey pedant-server=python c:\pedant-tool\bin\pedant-server.py
+
+> doskey phantomjs=C:\pedant-tool\browsers\phantomjs-1.9.7-windows\phantomjs.exe --webdriver=4445
+
+
+And now let's try launch pedant:
+
+> pedant-server
+
+you should see next output:
+
+> Bottle v0.13-dev server starting up (using WSGIRefServer())...
+
+> Listening on http://localhost:8081/
+
+> Hit Ctrl-C to quit.
+
+Stop server (ctrl+c) and type:
+
+> pedant
+
+you should see next output:
+
+> Pedant not found items for checking in current folder
+
+for checking phantomjs, type:
+
+> phantomjs
+
+you shold see output:
+
+> PhantomJS is launching GhostDriver...
+
+> [INFO  - blabla] GhostDriver - Main - running on port 4445
+
+## Yea! We do this! Pedant installed
+
+
+# Test launch: [ANY OS]
+
+1. type in your command-line\terminal:
+
+> pedant-server
+
+2. open in your browser: http://localhost:8081/
+
+you should see pedant web interface

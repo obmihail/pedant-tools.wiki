@@ -134,6 +134,6 @@ type in your command-line\terminal:
 
 > pedant-server
 
-open in your browser: http://localhost:8081/
+open in your browser: [http://localhost:8081/](http://localhost:8081/)
 
 you should see pedant web interface

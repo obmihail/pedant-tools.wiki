@@ -68,4 +68,13 @@ Wonderfull! Now you can use pedant! Look [[how-use-it]] for more info
 
 # [ Windows ]
 
-coming soon
+1. Install git: [manual](http://msysgit.github.com/), don't forget create rsa key and add to your github profile
+2. install python 2.7 and pip http://docs.python-guide.org/en/latest/starting/install/win/ (pedant need only python and pip)
+After install, set path:
+> setx path "%path%;C:\Python27\;C:\Python27\Scripts\"
+
+3. open command line
+4. Use git gui and clone this rep in **c:\pedant-tool\** folder
+5. Install selenium package:
+> pip install --install-option="--install-purelib=C:\pedant-tool\lib\python" -U selenium
+6. try run 

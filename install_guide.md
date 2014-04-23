@@ -36,8 +36,11 @@ you should see message:
 > [INFO  - blabla] GhostDriver - Main - running on port 4445
 
 ## create another aliases for short commands:
-pedant
-> echo "alias pedant='python ~/pedant-tool/bin/pedant'" >> ~/.bashrc
+pedant-screens
+> echo "alias pedant-screens='python ~/pedant-tool/bin/pedant-screens'" >> ~/.bashrc
+
+pedant-crawler
+> echo "alias pedant-crawler='python ~/pedant-tool/bin/pedant-crawler'" >> ~/.bashrc
 
 pedant-server
 > echo "alias pedant-server='python ~/pedant-tool/bin/pedant-server.py'" >> ~/.bashrc
@@ -88,7 +91,9 @@ Download phantomjs from http://phantomjs.org/download.html in  c:\pedant-tool\br
 
 Let's create aliases for fast launch:
 
-> doskey pedant=python c:\pedant-tool\bin\pedant
+> doskey pedant-screens=python c:\pedant-tool\bin\pedant-screens
+
+> doskey pedant-crawler=python c:\pedant-tool\bin\pedant-crawler
 
 > doskey pedant-server=python c:\pedant-tool\bin\pedant-server.py
 

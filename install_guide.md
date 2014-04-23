@@ -61,7 +61,7 @@ you should see in your terminal:
 
 stop server and run:
 
-> cd ~/pedant-tool/ && pedant
+> cd ~/pedant-tool/ && pedant-screens
 
 you should see message:
 
@@ -114,7 +114,7 @@ you should see next output:
 
 Stop server (ctrl+c) and type:
 
-> pedant
+> pedant-screens
 
 you should see next output:
 

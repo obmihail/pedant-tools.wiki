@@ -4,22 +4,22 @@
 > sudo apt-get install python-pip python-dev build-essential git
 
 ## clone this rep
-> mkdir ~/pedant-tool && git clone git@github.com:obmihail/pedant-tool.git ~/pedant-tool/
+> mkdir ~/pedant-tool && git clone git@github.com:obmihail/pedant-tools.git ~/pedant-tools/
 
 ## install selenium for python
-> pip install --install-option="--install-purelib=~/pedant-tool/lib/python" -U selenium
+> pip install --install-option="--install-purelib=~/pedant-tools/lib/python" -U selenium
 
 ## download phantomjs
-> mkdir ~/pedant-tool/browsers
+> mkdir ~/pedant-tools/browsers
 
-Download last version phantomjs for your system from http://phantomjs.org/download.html and extract archieve in ~/pedant-tool/browsers folder. At moment last version is 1.9.7
+Download last version phantomjs for your system from http://phantomjs.org/download.html and extract archieve in ~/pedant-tools/browsers folder. At moment last version is 1.9.7
 
 Don't forget make it executable:
-> chmod +x ~/pedant-tool/phantomjs-*/bin/phantomjs
+> chmod +x ~/pedant-tools/phantomjs-*/bin/phantomjs
 
 Now let's add alias for phantomjs in your ~/.bashrc
 
-> echo "alias phantomjs='~/pedant-tool/phantomjs-**1.9.7-linux-x86_64**/bin/phantomjs --webdriver=4445'" >> ~/.bashrc 
+> echo "alias phantomjs='~/pedant-tools/phantomjs-**1.9.7-linux-x86_64**/bin/phantomjs --webdriver=4445'" >> ~/.bashrc 
 
 reload rashrc
 
@@ -37,13 +37,13 @@ you should see message:
 
 ## create another aliases for short commands:
 pedant-screens
-> echo "alias pedant-screens='python ~/pedant-tool/bin/pedant-screens'" >> ~/.bashrc
+> echo "alias pedant-screens='python ~/pedant-tools/bin/pedant-screens'" >> ~/.bashrc
 
 pedant-crawler
-> echo "alias pedant-crawler='python ~/pedant-tool/bin/pedant-crawler'" >> ~/.bashrc
+> echo "alias pedant-crawler='python ~/pedant-tools/bin/pedant-crawler'" >> ~/.bashrc
 
 pedant-server
-> echo "alias pedant-server='python ~/pedant-tool/bin/pedant-server.py'" >> ~/.bashrc
+> echo "alias pedant-server='python ~/pedant-tools/bin/pedant-server.py'" >> ~/.bashrc
 
 ## reload bashrc
 > source ~/.bashrc
@@ -55,13 +55,13 @@ you should see in your terminal:
 
 > Bottle v0.13-dev server starting up (using WSGIRefServer())...
 
-> Listening on http://localhost:8081/
+> Listening on [http://localhost:8081/](http://localhost:8081/)
 
 > Hit Ctrl-C to quit.
 
 stop server and run:
 
-> cd ~/pedant-tool/ && pedant-screens
+> cd ~/pedant-tools/ && pedant-screens
 
 you should see message:
 
@@ -78,26 +78,26 @@ After install, set path for python and pip:
 
 > setx path "%path%;C:\Python27\;C:\Python27\Scripts\"
 
-Use git gui and clone this rep in **c:\pedant-tool\** folder
+Use git gui and clone this rep in **c:\pedant-tools\** folder
 
 Install selenium package:
 
-> pip install --install-option="--install-purelib=C:\pedant-tool\lib\python" -U selenium
+> pip install --install-option="--install-purelib=C:\pedant-tools\lib\python" -U selenium
 
 Install PIL library for python 2.7 from http://www.pythonware.com/products/pil/
 
-Download phantomjs from http://phantomjs.org/download.html in  c:\pedant-tool\browsers folder (you need create it)
+Download phantomjs from http://phantomjs.org/download.html in  c:\pedant-tools\browsers folder (you need create it)
 
 
 Let's create aliases for fast launch:
 
-> doskey pedant-screens=python c:\pedant-tool\bin\pedant-screens
+> doskey pedant-screens=python c:\pedant-tools\bin\pedant-screens
 
-> doskey pedant-crawler=python c:\pedant-tool\bin\pedant-crawler
+> doskey pedant-crawler=python c:\pedant-tools\bin\pedant-crawler
 
-> doskey pedant-server=python c:\pedant-tool\bin\pedant-server.py
+> doskey pedant-server=python c:\pedant-tools\bin\pedant-server.py
 
-> doskey phantomjs=C:\pedant-tool\browsers\phantomjs-1.9.7-windows\phantomjs.exe --webdriver=4445
+> doskey phantomjs=C:\pedant-tools\browsers\phantomjs-1.9.7-windows\phantomjs.exe --webdriver=4445
 
 
 And now let's try launch pedant:

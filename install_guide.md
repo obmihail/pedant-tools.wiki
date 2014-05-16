@@ -43,7 +43,7 @@ pedant-crawler
 > echo "alias pedant-crawler='python ~/pedant-tools/bin/pedant-crawler'" >> ~/.bashrc
 
 pedant-server
-> echo "alias pedant-server='python ~/pedant-tools/bin/pedant-server.py'" >> ~/.bashrc
+> echo "alias pedant-server='python ~/pedant-tools/bin/pedant-server'" >> ~/.bashrc
 
 ## reload bashrc
 > source ~/.bashrc
@@ -95,7 +95,7 @@ Let's create aliases for fast launch:
 
 > doskey pedant-crawler=python c:\pedant-tools\bin\pedant-crawler
 
-> doskey pedant-server=python c:\pedant-tools\bin\pedant-server.py
+> doskey pedant-server=python c:\pedant-tools\bin\pedant-server
 
 > doskey phantomjs=C:\pedant-tools\browsers\phantomjs-1.9.7-windows\phantomjs.exe --webdriver=4445
 

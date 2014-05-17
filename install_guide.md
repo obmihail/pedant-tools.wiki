@@ -1,31 +1,31 @@
 # [Ubuntu]
 
-## install pip,git
+1. install pip,git
 > sudo apt-get install python-pip python-dev build-essential git
 
-## clone this rep
+2. clone this rep
 > git clone git@github.com:obmihail/pedant-tools.git ~/pedant-tools/
 
-## run install script
+3. run install script
 > sh linux-install.sh
 
-## download phantomjs
+4. download phantomjs
 > mkdir ~/pedant-tools/browsers
 
 Download last version phantomjs for your system from http://phantomjs.org/download.html and extract archieve in ~/pedant-tools/browsers folder. At moment last version is 1.9.7
 
-Don't forget make it executable:
+5. Don't forget make it executable:
 > chmod +x ~/pedant-tools/phantomjs-*/bin/phantomjs
 
-add alias for phantomjs in your ~/.bashrc
+6. add alias for phantomjs in your ~/.bashrc
 
 > echo "alias phantomjs='~/pedant-tools/phantomjs-**1.9.7-linux-x86_64**/bin/phantomjs --webdriver=4445'" >> ~/.bashrc 
 
-## reload bashrc
+7. reload bashrc
 
 > source ~/.bashrc
 
-try run phantomjs
+8. try run phantomjs
 
 > phantomjs
 
@@ -35,7 +35,7 @@ you should see message:
 
 > [INFO  - blabla] GhostDriver - Main - running on port 4445
 
-## Now try run pedant-server
+9. Now try run pedant-server
 
 > pedant-server
 
@@ -47,7 +47,7 @@ you should see in your terminal:
 
 > Hit Ctrl-C to quit.
 
-stop server and run:
+10. stop server and run epdant-screens:
 
 > cd ~/pedant-tools/ && pedant-screens
 
@@ -55,28 +55,29 @@ you should see message:
 
 > Pedant not found items for checking in current folder
 
-## Wonderfull! Now you can use pedant! Look [[how-use-it]] for more info
+### Wonderfull! Now you can use pedant! Look [[how-use-it]] for more info
 
 # [ Windows ]
 
-Install git: [manual](http://msysgit.github.com/), don't forget create rsa key and add to your github profile
+1. Install git: [manual](http://msysgit.github.com/), don't forget create rsa key and add to your github profile
 
-Install python 2.7 and pip [http://docs.python-guide.org/en/latest/starting/install/win/](http://docs.python-guide.org/en/latest/starting/install/win/)
-After install, set path for python and pip (**open command-line as administator**):
+2. Install **python 2.7** and **pip** [http://docs.python-guide.org/en/latest/starting/install/win/](http://docs.python-guide.org/en/latest/starting/install/win/)
+
+3. After install, set path for python and pip (**open command-line as administator**):
 
 > setx path "%path%;C:\Python27\;C:\Python27\Scripts\"
 
-Use git gui and clone this rep in **c:\pedant-tools\** folder
+4. Use git gui and clone this rep in **c:\pedant-tools\** folder
 
-Install selenium package:
+5. Use **pip** and install selenium package:
 
 > pip install --install-option="--install-purelib=**C:\pedant-tools**\lib\python" -U selenium
 
-Install PIL library for python 2.7 from here: [http://www.pythonware.com/products/pil/](http://www.pythonware.com/products/pil/)
+6. Install PIL library for python 2.7 from here: [http://www.pythonware.com/products/pil/](http://www.pythonware.com/products/pil/)
 
-Download phantomjs from here: [http://phantomjs.org/download.html](http://phantomjs.org/download.html) in  c:\pedant-tools\browsers folder (you need create it)
+7. Download phantomjs from here: [http://phantomjs.org/download.html](http://phantomjs.org/download.html) in  c:\pedant-tools\browsers folder (you need create it)
 
-Let's create aliases for fast launch (run command-line as administrator):
+8. Let's create aliases for fast launch (**run command-line as administrator**):
 
 > doskey pedant-screens=python c:\pedant-tools\bin\pedant-screens
 
@@ -87,7 +88,7 @@ Let's create aliases for fast launch (run command-line as administrator):
 > doskey phantomjs=C:\pedant-tools\browsers\phantomjs-1.9.7-windows\phantomjs.exe --webdriver=4445
 
 
-And now let's try launch pedant (run commad line as your user):
+9. And now let's try launch pedant (run commad line as your user):
 
 > pedant-server
 
@@ -99,7 +100,7 @@ you should see next output:
 
 > Hit Ctrl-C to quit.
 
-Stop server (ctrl+c) and type:
+10. Stop server (ctrl+c) and run pedant-screens:
 
 > pedant-screens
 
@@ -118,14 +119,3 @@ you shold see output:
 > [INFO  - blabla] GhostDriver - Main - running on port 4445
 
 ## Yea! We do this! Pedant installed
-
-
-# Test launch: [ANY OS]
-
-type in your command-line\terminal:
-
-> pedant-server
-
-open in your browser: [http://localhost:8081/](http://localhost:8081/)
-
-you should see pedant web interface

@@ -8,7 +8,7 @@ tool can work in any directory. For example i'm create ~/mytestproject directory
 
 2. Create **pedant.json** config file (it's optional) in your working directory
 
-   Example configuration:
+    Example configuration:
     ```json
     {
       "prj_name":"my_awesome_project",
@@ -29,20 +29,23 @@ tool can work in any directory. For example i'm create ~/mytestproject directory
          { "name":"Firefox", "window_size":[1024,768], 
            "wd_url": "http://127.0.0.1:4444/wd/hub" }
       ]
-
+     
      }
 
     ```
-
-    Parameters:
-    - **prj_name** - name of your project. This name using for identification your project and taked screenshots. Optional parameter. By default your project name will be equal of folder name
-
-    - **fast** - this is list of browsers for fast working mode
-
-    - **full** - this is list of browsers for full working mode
     
-    - **url_static_mask** - this parameter using for static file scanning. Pedant can find *.html files in your working directory and use this parameter for generate http url of file. Example: you have trololo.html file in working directory. Working directory name is "Misha". And this parameter value is "http://localhost/#PRJ_NAME#/#ITEM_NAME#". Pedant find trololo.html in Misha directory and open next url: "http://localhost/MISHA/trololo.html"
-
+    Parameters:
+        - **prj_name** - name of your project. This name using for identification your project and taked screenshots. Optional parameter. By default your project name will be equal of folder name
+        
+        - **fast** - this is list of browsers for fast working mode
+        
+        - **full** - this is list of browsers for full working mode
+        
+        - **url_static_mask** - mask for static files. 
+        Example: you have trololo.html file in working directory. 
+        Working directory name is "Misha". 
+        And this parameter value is "http://localhost/#PRJ_NAME#/#ITEM_NAME#". 
+        Pedant find trololo.html in Misha directory and open next url: "http://localhost/MISHA/trololo.html"
 
 3. run pedant-screens
 
@@ -50,7 +53,7 @@ tool can work in any directory. For example i'm create ~/mytestproject directory
 
     > Pedant started at 17-05-2014 15:06:56
 
-    > 4 / 4 finished | Active workers: 2
+    > 2 / 4 finished | Active workers: 2
 
     > Pedant finished at 17-05-2014 15:07:08
 

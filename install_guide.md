@@ -39,7 +39,7 @@
     
     > Hit Ctrl-C to quit.
 
-10. stop server and run epdant-screens:
+10. stop server and run pedant-screens:
 > cd ~/pedant-tools/ && pedant-screens
 
     you should see message:
@@ -97,7 +97,7 @@
 11. for launch phantomjs, type:
 > phantomjs
 
-    you shold see output:
+    you should see output:
 
     > PhantomJS is launching GhostDriver...
 

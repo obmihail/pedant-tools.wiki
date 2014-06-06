@@ -7,7 +7,7 @@
 > git clone git@github.com:obmihail/pedant-tools.git ~/pedant-tools/
 
 3. run install script
-> sh linux-install.sh
+> sudo sh linux-install.sh
 
 4. download phantomjs from http://phantomjs.org/download.html and extract archieve in ~/pedant-tools/browsers folder. At moment last version is 1.9.7.
 

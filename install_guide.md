@@ -12,10 +12,10 @@
 4. download phantomjs from http://phantomjs.org/download.html and extract archieve in ~/pedant-tools/browsers folder. At moment last version is 1.9.7.
 
 5. Don't forget make it executable:
-> chmod +x ~/pedant-tools/phantomjs-*/bin/phantomjs
+> chmod +x ~/pedant-tools/browsers/phantomjs-*/bin/phantomjs
 
 6. add alias for phantomjs in your ~/.bashrc
-> echo "alias phantomjs='~/pedant-tools/phantomjs-**1.9.7-linux-x86_64**/bin/phantomjs --webdriver=4445'" >> ~/.bashrc 
+> echo "alias phantomjs='~/pedant-tools/browsers/phantomjs-**1.9.7-linux-x86_64**/bin/phantomjs --webdriver=4445'" >> ~/.bashrc 
 
 7. reload bashrc
 > source ~/.bashrc

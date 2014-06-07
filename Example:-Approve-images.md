@@ -1,0 +1,1 @@
+# Example: Approve images

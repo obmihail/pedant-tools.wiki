@@ -11,6 +11,7 @@ tool can work in any directory. For example i'm create ~/mytestproject directory
     Example configuration:
     ```json
     {
+      "url_mask":""http://localhost:8080/mystaticfiles/#PRJ_NAME#/production/#ITEM_NAME#"",
       "prj_name":"my_awesome_project",
       "max_workers": 4,
       "fast":[ 

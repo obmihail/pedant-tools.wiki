@@ -12,7 +12,9 @@ class PedantHandlers(PedantStandartHandlers):
 		#print self.run_js( "return document.readyState == 'complete'" )
 ```
 
-*Class reference:
+before_screenshot - its function called before taking screenshot, after opening page
+
+*Class reference*:
 
 self.browser['instance'] - standart selenium browser instance
 

@@ -1,0 +1,21 @@
+1. create file **PedantHandlers.py** in your wirking directory
+
+2. Put code into **PedantHandlers.py** :
+
+`from PedantStandartHandlers import PedantStandartHandlers
+
+class PedantHandlers(PedantStandartHandlers):
+
+	def before_screenshot(self,item):
+		self.wait_js( "return document.readyState != 'complete'", 5000 )
+		#print self.run_js( "return document.readyState == 'complete'" )`
+
+3. Its all
+
+*Class reference:
+
+self.browser['instance'] - standart selenium browser instance
+
+self.wait_js( js,timeout = 300, period = 500 ) - wait "timeout" milisecond while "js" code return True
+
+self.run_js( js ) - function for running "js" code

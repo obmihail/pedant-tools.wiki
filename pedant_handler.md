@@ -2,7 +2,8 @@
 
 2. Put code into **PedantHandlers.py** :
 
-`from PedantStandartHandlers import PedantStandartHandlers
+`
+from PedantStandartHandlers import PedantStandartHandlers
 
 class PedantHandlers(PedantStandartHandlers):
 

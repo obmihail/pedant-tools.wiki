@@ -12,7 +12,7 @@ class PedantHandlers(PedantStandartHandlers):
 		#print self.run_js( "return document.readyState == 'complete'" )
 ```
 
-before_screenshot - its function called before taking screenshot, after opening page
+**before_screenshot** - its function called before taking screenshot, after opening page
 
 *Class reference*:
 

@@ -3,13 +3,16 @@
 2. Put code into **PedantHandlers.py** :
 
 `
+
 from PedantStandartHandlers import PedantStandartHandlers
 
 class PedantHandlers(PedantStandartHandlers):
 
 	def before_screenshot(self,item):
 		self.wait_js( "return document.readyState != 'complete'", 5000 )
-		#print self.run_js( "return document.readyState == 'complete'" )`
+		#print self.run_js( "return document.readyState == 'complete'" )
+`
+
 *Class reference:
 
 self.browser['instance'] - standart selenium browser instance

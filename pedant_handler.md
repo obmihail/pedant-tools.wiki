@@ -1,9 +1,8 @@
 1. create file **PedantHandlers.py** in your wirking directory
 
-2. Put code into **PedantHandlers.py** :
+2. Put code into **PedantHandlers.py** (see **test_project/PedantHandlers.py** for example) :
 
-`
-
+```python
 from PedantStandartHandlers import PedantStandartHandlers
 
 class PedantHandlers(PedantStandartHandlers):
@@ -11,7 +10,7 @@ class PedantHandlers(PedantStandartHandlers):
 	def before_screenshot(self,item):
 		self.wait_js( "return document.readyState != 'complete'", 5000 )
 		#print self.run_js( "return document.readyState == 'complete'" )
-`
+```
 
 *Class reference:
 

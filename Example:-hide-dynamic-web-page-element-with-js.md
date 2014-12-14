@@ -1,1 +1,0 @@
-# Example: hide dynamic web page element with js

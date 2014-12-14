@@ -9,16 +9,11 @@ Pedant - it's cross - platform tools for checking web pages.
 Pedant has utilites:
 
 - [pedant-screens](screens-using) ( compare screenshots by urls )
-- [pedant-crawler](crawler-using) ( crawl website and save urls in json file )
-- [pedant-checker](checker-using) ( check urls with your checklist by json file )
-- [pedant-server](server-using) ( view screen reports, approve screenshots and checker reports )
+- [pedant-server](server-using) ( manage projects, reports, screenshots )
 
-
-## Read me moar
-* [How install pedant](install_guide)
-* [How to use pedant-crawler](crawler-using)
-* [How to use pedant-checker](checker-using)
-* [How to use pedant-screens](screens-using)
-* [How launch pedant-server](server-using)
+## Read moar
+* [How to use pedant-checker](checker_howto)
+* [How to use pedant-screens](screens_howto)
+* [How launch pedant-server](server_howto)
 * [Problems and solutions](solutions_guide)
-* [Life examples](examples_guide)
+* [Typical usage](examples_guide)

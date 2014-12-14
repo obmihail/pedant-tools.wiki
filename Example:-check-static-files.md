@@ -1,1 +1,0 @@
-# Example: check static files

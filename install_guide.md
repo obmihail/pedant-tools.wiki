@@ -1,3 +1,12 @@
+# [For fast start]
+If you do not know about python, pip, git - use [portable version](https://github.com/obmihail/pedant-tools/tree/pedant-portable)
+
+Manual:
+* Download [zip](https://github.com/obmihail/pedant-tools/archive/pedant-portable.zip)
+* Extract it
+* In windows: Launch bin/pedant-server.bat 
+* In linux: make bin/pedant-server executable (chmod +x bin/pedant-server) and run it (./bin/pedant-server)
+
 # [Ubuntu]
 
 1. install pip,git
@@ -7,7 +16,7 @@
 > git clone git@github.com:obmihail/pedant-tools.git ~/pedant-tools/
 
 3. run install script
-> sudo sh linux-install.sh
+> sh linux-install.sh
 
 4. download phantomjs from http://phantomjs.org/download.html and extract archieve in ~/pedant-tools/browsers folder. At moment last version is 1.9.7.
 

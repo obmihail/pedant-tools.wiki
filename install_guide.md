@@ -6,6 +6,7 @@ Manual:
 * Extract it
 * In windows: Launch bin/pedant-server.bat 
 * In linux: make bin/pedant-server executable (chmod +x bin/pedant-server) and run it (./bin/pedant-server)
+* open [Pedant main page](http://localhost:8081) 
 
 # [Ubuntu]
 

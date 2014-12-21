@@ -19,7 +19,7 @@ For fast solution you can try it:
 
 ##  [ERROR] Can not connect to browser: ...
 
-This error occurs if pedant can not create connection for selenium-server. Check your wd_url parameter and selenium-server status on wd host ( http://{wd_url}/status )
+This error occurs if pedant can not create connection for selenium-server. Check your wd_url parameter and selenium-server status on your wd host - [example url]( http://localhost:4444/status )
 
 ## I do not know how to write config
 
